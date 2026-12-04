@@ -31,9 +31,19 @@ La carpeta `features/` contiene 12 archivos `.feature`, uno por cada User Story 
 | us10_actualizar_estado_incidente.feature | US10 | EP03 |
 | us11_exportar_expediente_reporte.feature | US11 | EP03 |
 | us12_gestionar_acciones_distribucion.feature | US12 | EP03 |
+| us13_rendimiento_respuesta.feature | US13 | Requisito no funcional |
+| us14_proteger_privacidad_y_acceso.feature | US14 | Requisito no funcional |
+| us15_disponibilidad_y_recuperacion.feature | US15 | Requisito no funcional |
+| us16_compatibilidad_documentos_pdf.feature | US16 | Requisito no funcional |
 
-## Importante: requisito de historias no funcionales
-El enunciado del Trabajo Final solicita pruebas para historias de dos épicas de core business y, además, cuatro historias de usuario no funcionales. Las 12 historias actuales del informe son funcionales. Por ello, este paquete cubre las 12 historias funcionales existentes, pero no inventa cuatro historias no funcionales ni las presenta como si ya estuvieran aprobadas en el backlog. Para cumplir íntegramente ese punto, el equipo debe definir e incorporar cuatro US no funcionales y después añadir sus archivos `.feature`.
+## Historias de usuario no funcionales US13-US16
+Se agregaron cuatro historias no funcionales con escenarios Gherkin:
+- **US13 Rendimiento:** tiempos objetivo para operaciones frecuentes.
+- **US14 Seguridad y privacidad:** control de acceso, comunicación cifrada y auditoría.
+- **US15 Disponibilidad y recuperación:** disponibilidad mensual y objetivos de recuperación.
+- **US16 Compatibilidad PDF:** apertura de copias en lectores PDF convencionales.
+
+**Importante:** los umbrales cuantitativos incluidos (95% de solicitudes en hasta 3 segundos, disponibilidad de 99.5%, recuperación en 4 horas y pérdida máxima de datos de 1 hora) son valores propuestos para especificar criterios medibles. No aparecen como valores aprobados en la evidencia del informe original. El equipo debe validarlos y adoptarlos formalmente antes de presentarlos como compromisos definitivos del producto. Las cuatro historias deben incorporarse al Product Backlog con prioridad, estimación y planificación de sprint coherentes.
 
 ## Git y GitHub
 El enunciado también pide control de versiones con Git/GitHub y consignar en el informe la ruta real del repositorio. Este paquete no crea ni publica un repositorio remoto. Después de crear el repositorio en GitHub:
